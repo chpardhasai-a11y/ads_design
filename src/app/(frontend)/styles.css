@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", Arial, sans-serif;
+  --color-ink: #17243a;
+  --color-muted: #53647b;
+  --color-line: #e0e7ef;
+  --color-action: #1459dc;
+  --color-canvas: #f4f7fb;
+}
+
+@layer base {
+  html:has([data-campaign-editor]),
+  body:has([data-campaign-editor]) {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  button:not(:disabled), summary { cursor: pointer; }
+  :where(button, input, select, a, summary):focus-visible {
+    outline: 2px solid #1459dc;
+    outline-offset: 3px;
+  }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}

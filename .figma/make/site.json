@@ -1,0 +1,10 @@
+{
+  "description": "Self-serve ad booking platform enabling advertisers to purchase digital, TV, and publishing ad inventory across Network18 properties with an intuitive, configurable interface.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
